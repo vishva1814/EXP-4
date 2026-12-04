@@ -1,6 +1,6 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |vishva s | **Reg. No.:** |26007418 |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
