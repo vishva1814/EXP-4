@@ -2,7 +2,7 @@
 
 | **Name:** |vishva s | **Reg. No.:** |26007418 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |4/12/2026 | **Batch / Section:** |26ODJ102 |
 
 ---
 
